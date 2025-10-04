@@ -92,6 +92,8 @@ func SubstituteVariables(
 		}
 	}
 
+	fmt.Printf("Got some substitutions...: %+v", vars)
+
 	// run bash variable substitutions
 	if len(vars) > 0 {
 		jsonData, err := varSubstitution(resData, vars)
